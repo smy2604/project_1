@@ -1,0 +1,79 @@
+.extra-player-box {
+  width: 100%;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-radius: 16px;
+  padding: 14px 16px;
+  margin: 6px 0 4px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.player-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.player-btn {
+  appearance: none;
+  border: none;
+  border-radius: 999px;
+  padding: 8px 16px;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  background: #06d6a0;
+  color: #161032;
+  transition: transform 0.1s ease, background 0.15s ease;
+}
+
+.player-btn:hover {
+  background: #2ce8b6;
+}
+
+.player-btn.playing {
+  background: #ef476f;
+  color: #fff;
+}
+
+.player-status {
+  font-size: 12px;
+  color: #d7ccff;
+  text-align: right;
+}
+
+.visualizer {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 4px;
+  height: 22px;
+}
+
+.vis-bar {
+  width: 4px;
+  height: 6px;
+  background: #ffd166;
+  border-radius: 999px;
+  transition: height 0.12s ease;
+}
+
+.btn.reroll {
+  background: rgba(255, 209, 102, 0.18);
+  border: 1px solid #ffd166;
+  color: #ffd166;
+  min-width: 220px;
+}
+
+.btn.reroll:hover {
+  background: rgba(255, 209, 102, 0.3);
+}
+
+.reroll-info {
+  font-size: 12px;
+  color: #d7ccff;
+  margin: -6px 0 2px;
+}
